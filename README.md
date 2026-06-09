@@ -36,10 +36,10 @@ uv sync --active --prerelease=allow
 jupyter kernelspec list
 
 # 9. Delete a jupyter kernel
-jupyter kernelspec uninstall responses
+jupyter kernelspec uninstall azureml
 
 # 10. Create kernel for the jupyter notebook
-python -m ipykernel install --name responses --use
+python -m ipykernel install --name azureml --use
 
 # 11. To deactivate
 deactivate
